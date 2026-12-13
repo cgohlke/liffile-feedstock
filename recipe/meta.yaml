@@ -1,5 +1,5 @@
 {% set name = "liffile" %}
-{% set version = "2026.11.12" %}
+{% set version = "2026.12.12" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/liffile-{{ version }}.tar.gz
-  sha256: a405c45a04f38150a7f3631076715943708164f1e9140ac5fb3dbb1a88363484
+  sha256: 1100808b03071da994a1bba4eaa527ffcefb50ad64c26b80e7fd6152750e8b19
 
 build:
   entry_points:
